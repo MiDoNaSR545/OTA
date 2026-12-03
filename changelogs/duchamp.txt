@@ -1,0 +1,23 @@
+Changelog
+=========
+
+06/07/2026
+---------------
+- initial official update
+
+21/08/2026
+---------------
+- Update from latest source changes
+
+02/10/2026
+--------------
+- Fenrir Included
+- Rework GameBar
+- Implement Bypass Charging
+- Include 4K60FPS recording in MiuiCamera
+- Unlock Leica features and update camera to V6.7
+
+13/10/2026
+-------------
+- Incude Thermal limit to XiaomiParts
+- Redesign Xiaomi Parts Ui

@@ -1,0 +1,30 @@
+{
+  "response": [
+    {
+      "maintainer": "Keosh",
+      "oem": "Poco",
+      "device": "mondrian",
+      "filename": "Lunaris-AOSP-mondrian-OFFICIAL-3.12-VANILLA-2026100310.zip",
+      "download": "https://sourceforge.net/projects/ghosuto/files/mondrian/vanilla/Lunaris-AOSP-mondrian-OFFICIAL-3.12-VANILLA-2026100310.zip/download",
+      "timestamp": 1791022582,
+      "md5": "2cb987ee8be2aa83471c27cc09886d37",
+      "sha256": "7be953f78832dd9da9be3a9f5bb8343560f2c3829cbf81f5bb0d96f413299b8a",
+      "size": 2619260544,
+      "version": "3.12",
+      "os_patch_level": "2026-09-01",
+      "os_sdk_level": 36,
+      "buildtype": "userdebug",
+      "forum": "",
+      "gapps": "",
+      "firmware": "",
+      "modem": "",
+      "bootloader": "",
+      "recovery": "https://orangefox.download/device/6574e52f7f9618c5be6930ab",
+      "paypal": "https://buymeacoffee.com/keosh",
+      "telegram": "https://t.me/keoshlapgroup",
+      "dt": "",
+      "common-dt": "",
+      "kernel": ""
+    }
+  ]
+}

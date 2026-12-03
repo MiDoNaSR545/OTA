@@ -1,6 +1,54 @@
 Changelog
 =========
 
+15/11/2026
+---------------
+- Sync with latest source
+- Disabled ART
+- Removed Sf Boost
+- added filters on camera
+- Fixed systemui restart option
+- tweeked powerhint for better battery
+- switched new Camera
+- scarlet v7
+- moto dolby and vision
+
+
+24/08/2026
+---------------
+- Sync with latest source
+-Enabled ART
+-Removed Checkpoint_gc
+-Switch to skiaglthreaded renderthread backend
+
+
+11/08/2026
+---------------
+- Sync with latest source
+
+
+
+27/07/2026
+---------------
+- Sync with latest source
+- removed sf boost
+- fix some BQF stuffs
+- removed bypass charging support.
+- add some changes for better idle
+- NON root Scarlet 6.0
+
+
+
+21/04/2026
+---------------
+- Sync with latest source
+- added proper flags
+- added systemui restart overlay
+- enabled x reality
+- Introduce init.lahaina.perf.rc for performance tuning
+
+
+
 21/04/2026
 ---------------
 - Sync with latest source

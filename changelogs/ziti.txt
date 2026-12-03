@@ -1,6 +1,44 @@
 Changelog
 =========
 
+19/09/2026
+---------------
+- fix secure element log spam
+- merge upstream kernel
+- no more builtin KernelSU-Next
+- sync latest source (as of 19-09-2026)
+
+24/08/2026
+---------------
+- add back accidentally removed KernelSU Next
+- use vulkan as default
+- conditionally use erofs in GMS builds
+- sync latest source (as of 24-08-2026)
+
+21/08/2026
+---------------
+- drop Vanadium browser and WebView
+- update blobs from CPH2569_15.0.0.1902(EX01)
+- sync latest source (as of 21-08-2026)
+
+21/07/2026
+---------------
+- update KernelSU-Next to v3.3.0
+- update SusFS to v2.2.0
+- merge upstream dolby changes
+- add back GameBar
+- add Vanadium browser and WebView
+- sync latest source
+
+03/07/2026
+---------------
+- update blobs from CPH2569_15.0.0.1901(EX01)
+- sync upstream tree changes
+- fix ogg audio (ringtones) playback issue
+- fix high cpu usage lock on app launch
+- removed GameBar
+- other miscellaneous changes
+
 05/06/2026
 ---------------
 - Initial Official release
@@ -10,3 +48,4 @@ Changelog
 - added GameBar
 - always use lz4 for zram
 - other miscellaneous changes
+

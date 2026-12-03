@@ -1,0 +1,30 @@
+{
+  "response": [
+    {
+      "maintainer": "NoEscape.exe",
+      "oem": "OnePlus",
+      "device": "OnePlus Nord 5G",
+      "filename": "Lunaris-AOSP-avicii-OFFICIAL-3.13-GMS-2026111401.zip",
+      "download": "https://sourceforge.net/projects/ghosuto/files/avicii/Lunaris-AOSP-avicii-OFFICIAL-3.13-GMS-2026111401.zip/download",
+      "timestamp": 1794620912,
+      "md5": "c59a06339f1da5fd05db560ea844cace",
+      "sha256": "b4e24a43fa9da1a7b4cacab0096ee0a9755d6b0318c77c0107c8e4cb559fb944",
+      "size": 2837193291,
+      "version": "3.13",
+      "os_patch_level": "2026-11-01",
+      "os_sdk_level": 36,
+      "buildtype": "user",
+      "forum": "https://t.me/noescape_basement",
+      "gapps": "",
+      "firmware": "",
+      "modem": "",
+      "bootloader": "",
+      "recovery": "https://sourceforge.net/projects/ghosuto/files/avicii/recovery",
+      "paypal": "",
+      "telegram": "https://t.me/noescape_basement",
+      "dt": "https://github.com/Avicii-Labs/android_device_oneplus_avicii",
+      "common-dt": "",
+      "kernel": "https://github.com/Avicii-Labs/android_kernel_oneplus_avicii"
+    }
+  ]
+}

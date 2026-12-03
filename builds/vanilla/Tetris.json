@@ -1,0 +1,28 @@
+{
+  "response": [
+    {
+      "maintainer": "Ashwani",
+      "oem": "Nothing",
+      "device": "Tetris",
+      "filename": "Lunaris-AOSP-Tetris-OFFICIAL-3.12-VANILLA-2026081416.zip",
+      "download": "https://sourceforge.net/projects/ghosuto/files/Tetris/Lunaris-AOSP-Tetris-OFFICIAL-3.12-VANILLA-2026081416.zip/download",
+      "timestamp": 1786724854,
+      "md5": "8c3a8b50afac3b51bfaebc0bb4079d93",
+      "sha256": "f4a5437a3ce171f3f293ddcf22557b89867d1c886ea3eb0f9c86ebd8bc3ea1a1",
+      "size": 2789136334,
+      "version": "3.12",
+      "buildtype": "user",
+      "forum": "https://t.me/being_ashwani",
+      "gapps": "",
+      "firmware": "",
+      "modem": "",
+      "bootloader": "",
+      "recovery": "",
+      "paypal": "https://buymeacoffee.com/ashwani_02",
+      "telegram": "https://t.me/being_ashwani",
+      "dt": "",
+      "common-dt": "",
+      "kernel": ""
+    }
+  ]
+}

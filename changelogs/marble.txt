@@ -1,6 +1,143 @@
 Changelog
 =========
 
+03/11/26
+- Introduce Smart Performance Profiles with per-app customization
+- Add Balanced+ and Performance+ profiles
+- Optimize CPU and GPU frequency management across performance profiles
+- Fix conflicts between global and per-app performance profiles
+- Prioritize Game Space profiles over per-app profiles
+- Add active performance profile indicator in Game Space
+- Improve performance profile switching and boost handling
+- Resolve CPU frequency cap and boost conflicts in Saver mode
+- Optimize gaming GPU frequency scaling
+- Introduce Smart Bluetooth Audio Profiles
+- Add Balanced, High Quality (LDAC), and Stable Bluetooth modes
+- Improve Bluetooth audio profile switching
+- Fix Bluetooth audio routing issues during profile switching
+- Address temporary screen freezes during Bluetooth device connection
+- Improve Bluetooth codec detection and status reporting
+- Restore saved Bluetooth audio profiles on reconnection
+- Improve bypass charging persistence across charger reconnections
+- Optimize SurfaceFlinger idle timer configuration
+- Optimize GPU idle timer for improved power efficiency
+- Upstream Linux kernel from 5.10.269 to 5.10.276
+- Merge additional upstream kernel fixes and improvements
+- Improve overall performance and power management
+
+**25/11/26**
+- Optimize Gaming and Default thermal profiles
+- Enable advanced display colors flag
+- Use instance 2 of PCM_RECORD for voice recognition
+- Use mic-asr path for voice recognition
+- Fix invalid voice recognition stream KVs
+- Drop unused Aperture camera app configuration
+- Replace DEVICE_HOST_WHITE_LIST with DEVICE_HOST_ALLOW_LIST
+- Improve thermal profile switching and recovery
+- Restore default thermal profile and cache successful writes only
+- Switch default thermal profile index to 0
+- Reconfigure cpuset CPU masks
+- Restore thermal profile when service starts
+- Match thermal profile packages by exact name
+- Add balanced GAME powerhint tuning
+- Optimize Gaming and Default thermal profiles
+- Sync vendor with device tree
+- Prioritize sound controls and adapt settings layout to available width
+- Fine-tune Dynamic volume boost and Music headphone EQ strength
+
+12/11/26
+Pixel launcher back
+No more freeze Bluetooth connecting
+sm8450-common:vintf: declare KeyMint IRemotelyProvisionedComponent
+upstream kernel 5.10.269 gki
+media: align diwali_v2 codec config with default includes
+sm8450-common: Move Bluetooth profile property to system_ext
+Revert "sm8450-common: Load goodix_3626 module for Goodix fingerprint"
+Drop unused Aperture camera app configuration
+DEVICE_HOST_WHITE_LIST -> DEVICE_HOST_ALLOW_LIST
+Silence libssccalapi spam when light sensor is enabled
+Dolby:Dax updated
+powerhint: Fix uclamp boost priority
+powerhint: add different session for ADPF (Blur & Game)
+add sched_boost PowerHint node
+powerhint: optimise adpf & remove unnecessary actions
+powerhint: Preserve the top-app uclamp baseline
+
+
+01/10/26
+- Wire up per fps sf durations. (Enjoy more smoothness now)
+- Moved from phase offsets to work durations.
+- Build libvmmem from source.
+- Cleanup in wifi overlays and bluetooth overlays.
+- Fixed issues with light sensor.
+- Added new me3 ui improvement in dolby and also improvement in overall audio quality.
+- Merged all other device tree changes from the lineageOS repo.
+
+16/09/26
+- dolby:Added Vietnamese translations
+- Update Indonesian translations
+- Remove the unused AnimatedEqualizerHeader composable
+- Extract equalizer section header and unify bottom spacer
+- Give equalizer nav tab an accessible name when unselected
+- Fix app-profile monitor after a sticky service restart
+- Redesign UI with Material 3 Expressive colors
+- Derive equalizer frequency range from band data
+- Dolby Credits Ghousto
+- Pixel launcher disabled (temp)
+
+13/09/26
+- dolby: kang dax-defualt from aospa
+- sm8450-common: Disable all CLO-specific perf features
+- sm8450-common: sensors: Avoid NULL pointer dereference in activate
+- sm8450-common: remove some props
+- sm8450-common: tune dalvik heap for 8/12gb variant
+- sm8450-common: powerhint: Tweak some values for efficiency
+- sm8450-common: Optimizing dalvik heap configs
+- sm8450-common: init: Configure uclamp defaults
+- dolby: fix missing comma in mainContributors list
+- dolby: Add AutoEQ headphone correction profiles contributor entry
+- dolby: Add persian translations
+- dolby: Redesign main card banner with Dolby logo
+- dolby: Add per-band fine tuner to equalizer
+- dolby: Simplify translation contributor definitions
+- dolby: Add stacked animated avatars with multi-contributor support
+- dolby: Add Vietnamese translations
+
+13/08/26
+- further reduce config_highResTaskSnapshotScale
+- Set max cached processes 256
+- add prime core freq boost in INTERACTION
+- dolby: Apply Dolby profiles only to compatible audio routes.
+
+04/08/26
+- switched 64bit
+- latest source synced
+- Added Vulkan support and media fix
+- Powerhint updated
+- Disabled ADVANCED_DISPLAY_COLOR
+
+
+24/07/24 - Hotfix
+- Dropped 64bit
+- add back L3MinFreq under INTERACTION
+- increase audio offload buffer size from 32KB to 64KB
+
+23/07/26
+- switched 64bit
+- Dolby updated Auto EQ profiles
+- Updated Powerhint
+- Introduce Performance Monitor
+
+
+05/07/26
+- sm8450-common: Set debug.sf.disable_client_composition_cache to 0
+- sm8450-common: Remove fwk-detect lib from PRODUCT_PACKAGES
+- sm8450-common: Remove PASR leftovers
+- sm8450-common: overlay: Reduce blur radius
+- sm8450-common: Remove virtual framebuffer
+- sm8450-common: Disable continuous transaction tracing on all build types
+- Remove qc mem offline driver.
+
 25/06/26
 ------------
 - latest source synced

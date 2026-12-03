@@ -1,6 +1,46 @@
 Changelog
 =========
 
+12/01/2026
+----------
+- Added OnePlus Parts: Core control, gpu and cpu frequency manager, game specific thermal and fps limits, and more (settings> system> OnePlus Parts)
+- Integrated Melody for Oppo/Oneplus headphone control (bluetooth settings > Earbud settings)
+- Added Duck RKP HAL
+- Fixed reconnection delay when toggling wifi
+- Fixed duplicate 1x camera lens in Aperture
+- Fixed various crashes and bugs across different camera modes in Aperture
+
+09/29/2026
+----------
+- Added Bypass Charging support
+- Updated dolby audio config
+- Merged latest lineageOS changes
+
+08/30/2026
+----------
+- Updated blobs and firmware from OOS 16.0.10.500
+- Upstreamed kernel to 6.1.176
+- Prevent surfaceflinger from using big cluster
+- Fixed OOS camera shutter randomly freezing
+
+08/03/2026
+----------
+- Synced latest source changes
+
+07/24/2026
+----------
+- Fixed Oplus Gallery sharing feature
+- Updated common blobs from waffle OOS 16.0.9.400
+- Disabled all CLO-specific perf features
+- Allow surfaceflinger to use the big cluster
+
+07/11/2026
+----------
+- Updated blobs and firmware from OOS 16.0.8.300
+- Switched back to QTI perf HAL
+- Added OnePlus Camera and Gallery (credits to ahnet)
+- Upstreamed kernel to 6.1.174
+
 06/19/2026
 ----------
 - Disabled vulkan UI renderer

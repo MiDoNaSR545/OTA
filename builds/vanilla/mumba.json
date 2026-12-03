@@ -1,0 +1,30 @@
+{
+  "response": [
+    {
+      "maintainer": "NoEscape.exe",
+      "oem": "Motorola",
+      "device": "Motorola G57 Power",
+      "filename": "Lunaris-AOSP-mumba-OFFICIAL-3.13-VANILLA-2026111812.zip",
+      "download": "https://sourceforge.net/projects/ghosuto/files/mumba/Lunaris-AOSP-mumba-OFFICIAL-3.13-VANILLA-2026111812.zip/download",
+      "timestamp": 1795003623,
+      "md5": "14eed7ab4aeedb48a9896d6428947227",
+      "sha256": "68f5ab50818f892a8a577dd7f0052754aeab17cf602f6b0c762ab4eeceab7f8d",
+      "size": 1699949511,
+      "version": "3.13",
+      "os_patch_level": "2026-11-01",
+      "os_sdk_level": 36,
+      "buildtype": "user",
+      "forum": "https://t.me/noescape_basement",
+      "gapps": "",
+      "firmware": "",
+      "modem": "",
+      "bootloader": "",
+      "recovery": "https://sourceforge.net/projects/ghosuto/files/mumba/recovery/",
+      "paypal": "",
+      "telegram": "https://t.me/noescape_basement",
+      "dt": "https://github.com/Motorola-Parrot/android_device_motorola_mumba",
+      "common-dt": "https://github.com/Motorola-Parrot/android_device_motorola_sm6450-common",
+      "kernel": "https://github.com/Motorola-Parrot/android_kernel_motorola_sm6450"
+    }
+  ]
+}

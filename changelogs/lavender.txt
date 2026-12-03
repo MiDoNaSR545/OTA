@@ -1,9 +1,53 @@
 Changelog
 =========
 
+27/11/2026
+---------------   
+Synced with latest source
+
+24/11/2026
+---------------   
+• Switched to SW-NG kernel
+• Fixed USB audio output
+• Included DTB in boot image
+• Switched to Kawase2 render engine blur algorithm
+• Rework DMS access rules
+• Sync with hardware_dolby
+• Remove legacy OMX aliases from Dolby Codec2 decoders
+• Drop unused Doze package
+• Update blobs from LA.QSSI.17.0.r1-02900-qssi.0 (Audio, Audio FX modules, ANT+, CNE, DPM, Listen, Media, QMI)
+• Remove EXPENSIVE_RENDERING
+• Import Uclamp sysctl tunings from Raphael
+• Switch back to uclamp
+
+24/09/2026
+---------------   
+• Fixed Error1 when flashing via Orangefox
+
+20/09/2026
+---------------   
+• Fixed MTP, Wi-Fi, and Charging control
+• Sync with latest hardware_dolby
+• manifest: Bump target-level to 7
+
+08/07/2026
+---------------   
+• Sync with latest hardware_dolby
+• Setup reserved space
+• Enable SurfaceFlinger blur
+• Dropped uclamp treewide changes
+• Unset TARGET_CPU_ABI2
+• Rename /persist to /mnt/vendor/persist
+• Compile kernel without GCC
+• Add SP1 IR support
+• Import AIDL IR service
+• Set default Quick Settings tiles
+• Update brightness overlay values
+• Beautify RRO overlays
+• Drop launcher overlay
+
 12/06/2026
 ---------------   
-• Initial Project Lunaris-AOSP bring-up
 • Update brightness values
 • Define vendor_sysfs_kgsl SELinux type
 • Increase LMK thresholds

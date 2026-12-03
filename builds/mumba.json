@@ -1,28 +1,30 @@
 {
   "response": [
     {
-      "maintainer": "ZaraKnYu",
+      "maintainer": "NoEscape.exe",
       "oem": "Motorola",
-      "device": "mumba",
-      "filename": "Lunaris-AOSP-mumba-OFFICIAL-3.11-GMS-2026061910.zip",
-      "download": "https://sourceforge.net/projects/ghosuto/files/mumba/Lunaris-AOSP-mumba-OFFICIAL-3.11-GMS-2026061910.zip/download",
-      "timestamp": 1781866770,
-      "md5": "b61ead230f094138ad55feaea22a2ce0",
-      "sha256": "97cd9f1910a7af0c1b2ab732966968bcf89412bfa45c77da1460ec8241be2b23",
-      "size": 2275430401,
-      "version": "3.11",
+      "device": "Motorola G57 Power",
+      "filename": "Lunaris-AOSP-mumba-OFFICIAL-3.13-GMS-2026111811.zip",
+      "download": "https://sourceforge.net/projects/ghosuto/files/mumba/Lunaris-AOSP-mumba-OFFICIAL-3.13-GMS-2026111811.zip/download",
+      "timestamp": 1795002152,
+      "md5": "0ef8e6d99d8c79736ef3387a12f0b024",
+      "sha256": "86ee4cb8b9b33c5bbb08baea18c64c1eb4723016d6ccca7479457d4ff967b644",
+      "size": 2500380033,
+      "version": "3.13",
+      "os_patch_level": "2026-11-01",
+      "os_sdk_level": 36,
       "buildtype": "user",
-      "forum": "https://t.me/zaraknyu",
+      "forum": "https://t.me/noescape_basement",
       "gapps": "",
       "firmware": "",
       "modem": "",
       "bootloader": "",
-      "recovery": "https://sourceforge.net/projects/ghosuto/files/mumba/recovery/recovery.img/download",
+      "recovery": "https://sourceforge.net/projects/ghosuto/files/mumba/recovery/",
       "paypal": "",
-      "telegram": "https://t.me/zaraknyu",
-      "dt": "https://github.com/motorola-sm6435/android_device_motorola_mumba",
-      "common-dt": "",
-      "kernel": "https://github.com/motorola-sm6435/android_device_motorola_mumba-kernel"
+      "telegram": "https://t.me/noescape_basement",
+      "dt": "https://github.com/Motorola-Parrot/android_device_motorola_mumba",
+      "common-dt": "https://github.com/Motorola-Parrot/android_device_motorola_sm6450-common",
+      "kernel": "https://github.com/Motorola-Parrot/android_kernel_motorola_sm6450"
     }
   ]
 }

@@ -1,37 +1,62 @@
 Changelog
 =========
 
-19/06/2026
----------------
-- Synced with latest source
-- Lower gps debug level
-- Enabled Charging limit control support
-- Enable Smooth Display setting
-- Enable call recording by default
-- Always use lz4 for zram
-- Dropped Dolby effects and codecs
-- Cleanup init scripts
-- Enabled task profile and cgroups usage
-- Switch to STOCK kernel
-- Drop I/O prefetcher
-- Stop mounting TraceFS twice
-- Fixed random reboot 
-- Fixed OTA showing update with no updates
-- Added pvmfw partition support
-- Configured AlwaysOnDisplay
-- Configure aux camera for Aperture
-- Increase speaker volume
-- Disable WIFI RX wakelock feature
-- Make Powerhint json more compatible
-- Remove IO read_ahead_kb tune
-- Reset readahead values for 128 always
-- Remove duplicate bugreport service
-- remove not existing imports
-- Stop setting incremental prop
-- Build missing wifi-display libs
-- Build an enabled vbmeta image
-- fixed offline charging not working sometimes
+18/11/2026
+- Implement Moto Parts
+- Add Dolby Atmos back
+- Add Torch Strength Back
+- Fix AUX not working
+- Fix Animations lag
 
-08/06/2026
---------------
-- Initial Official lunaris release (3.11)
+15/11/2026
+- Switch to OSS Kernel and OSS Modules
+- Upstreamed Kernel to 6.6.144-HyperNet
+- Redo Powerhint
+- Improved AnTuTu Source
+- Merged Latest Source
+- Removed Dolby Atmos and MotCamera5
+- Fix UW Camera in Aperture
+- Removed Proprietary Firmware
+- Switched to Kawase2 Blur Algoritm
+
+27/09/2026
+- Implement Double Tap to wake
+- Disabled AOD
+- Source Upstream
+- Build Google Files
+- Build Google Maps
+
+13/09/2026
+- Revamp LunarisDolby UI
+- Add MotCamera5
+- Add Torch Strength
+
+27/08/2026
+- Implement LunarisDolby
+- Update Blobs to W1WAAS36.48-12-40-4
+- Drop QTI Power HAL and migrate to libperfmgr
+- Enable Wide Color Gamut support
+- Import missing liblmthermallistner
+- Add GameBar
+- Remove obsolete effects from audio_effects
+- Redo powerhint
+- Update Kernel from W1WAAS36.48-12-40-4 (6.6.102)
+- Drop AxionFx
+- Disable RX wakelock feature
+- Improve AnTuTu Score
+
+10/08/2026
+- Upstream Kernel to 6.6.142
+- Implement AxionFx
+- Fix distorted/crackling audio at volume levels above 50%
+
+08/08/2026
+- Fix random reboots
+- Drop ViPER4AndroidFX
+- Switch to AVC 3.1 for screen recording
+- Switch back to QTI Power HAL
+- Revert building libvmmem from source
+
+23/07/2026
+- Initial Official Release
+- Add ViPER4AndroidFX
